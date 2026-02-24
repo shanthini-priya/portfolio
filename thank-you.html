@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Sent - K.A. Kalyanasekar</title>
+    <style>
+        body {
+            background: linear-gradient(145deg, #0b1a33 0%, #0e2b47 100%);
+            color: white;
+            font-family: 'Inter', Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .success-card {
+            background: rgba(7, 32, 58, 0.7);
+            backdrop-filter: blur(6px);
+            border: 1px solid #26648b;
+            border-radius: 28px;
+            padding: 3rem;
+            max-width: 500px;
+            margin: 20px;
+            box-shadow: 0 0 30px #0099ff33;
+        }
+
+        h1 {
+            background: linear-gradient(135deg, #fff, #c7e5ff);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .checkmark {
+            font-size: 5rem;
+            color: #4ab5ff;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: #d0e2f2;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            background: #0077ff;
+            border: 1.5px solid #aad0ff;
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: #1068c0;
+            box-shadow: 0 0 28px #6bc8ff;
+        }
+
+        .redirect-note {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #8bb9ff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="success-card">
+        <div class="checkmark">✓</div>
+        <h1>Message Sent!</h1>
+        <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+        <a href="index.html#home" class="btn">Return to Portfolio</a>
+        <div class="redirect-note">Redirecting to home page in 5 seconds...</div>
+    </div>
+
+    <script>
+        setTimeout(function () {
+            window.location.href = "index.html#home";
+        }, 5000);
+    </script>
+</body>
+
+</html>
